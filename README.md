@@ -1,16 +1,109 @@
-# React + Vite
+# e-Kafic - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React + Vite web application for café management system with role-based user interfaces for admins, waiters, and guests.
 
-Currently, two official plugins are available:
+## 🎯 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Authentication & Authorization
+- **Login Page** - User authentication with role selection
+- **Role Select Page** - Multi-role access (Admin, Waiter, Guest)
+- **Role-Based Dashboards** - Different interfaces for each user role
 
-## React Compiler
+### Admin Dashboard
+- Complete café management interface
+- Administrative controls and oversight
+- Menu and order management capabilities
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Waiter Dashboard  
+- Order management from waiter perspective
+- Table/order tracking
+- Customer bill management
 
-## Expanding the ESLint configuration
+### Guest Menu
+- Browse available menu items
+- Order placement interface
+- Self-service ordering system
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Core Components
+- **AddOrderModal** - Modal dialog for creating new orders
+- **OrderPanel** - Display and manage orders
+- **BillView** - Generate and display customer bills
+- **API Service Layer** - Axios-based API communication
+
+## 🛠 Tech Stack
+
+- **React 19** - UI framework
+- **Vite 7** - Build tool & dev server
+- **React Router 7** - Client-side routing
+- **Axios** - HTTP client for API calls
+- **ESLint** - Code quality & linting
+- **CSS3** - Styling with dedicated component stylesheets
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm preview
+
+# Lint code
+npm run lint
+```
+
+The app will be available at `http://localhost:5173` (default Vite port)
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── AddOrderModal     # Order creation modal
+│   ├── BillView          # Bill management component
+│   └── OrderPanel        # Order display panel
+├── pages/               # Page-level components
+│   ├── Login             # User authentication
+│   ├── RoleSelect        # Role selection
+│   ├── AdminDashboard    # Admin interface
+│   ├── WaiterDashboard   # Waiter interface
+│   └── GuestMenu         # Guest ordering interface
+├── services/            # API & external services
+│   └── api.js            # Axios API client configuration
+├── App.jsx              # Main app component
+└── main.jsx             # Entry point
+```
+
+## 🔗 API Integration
+
+The application uses an API service layer for backend communication:
+- Configured in `src/services/api.js`
+- Uses Axios for HTTP requests
+- Backend API documentation available in `api-nemanja.txt`
+
+## 📝 Development
+
+- Components have dedicated CSS files for styling
+- ESLint configuration enforces code quality
+- HMR (Hot Module Replacement) enabled for fast development
+- React Router handles client-side navigation
+
+## 🤝 Contributing
+
+This is the frontend branch (`frontend`) of the e-Kafic project. The backend implementation is on the `main` branch.
+
+## 📄 License
+
+See main branch for license information.
