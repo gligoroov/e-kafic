@@ -1,0 +1,83 @@
+.role-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.role-container h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    color: #ffc107; 
+    text-transform: uppercase;
+}
+
+.role-container p {
+    font-size: 1.2rem;
+    color: #cccccc;
+    margin-bottom: 40px;
+}
+
+.role-buttons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.role-btn {
+    padding: 20px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #ffc107;
+    border-radius: 50px;
+    background: transparent;
+    color: #ffc107;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.2);
+}
+
+.role-btn:hover {
+    background-color: #ffc107;
+    color: #1a1a1a;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.4);
+}
+
+.guest-info {
+    max-width: 400px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 1px dashed #666;
+}
+
+.guest-info p {
+    font-size: 0.9rem;
+    margin: 0;
+    color: #aaaaaa;
+}
+
+.guest-info strong {
+    color: #007bff;
+}
+
+@media (max-width: 600px) {
+    .role-container h1 {
+        font-size: 2rem;
+    }
+    
+    .role-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+    }
+}
